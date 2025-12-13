@@ -12,7 +12,7 @@
     $conn = new mysqli("localhost", "root", "", "siamu");
     ?>
     <form action="insert_jadwal.php" method="POST" class="container mt-4">
-    <table border="1">
+        <table border="1">
             <tr>
                 <td colspan="2" align="center">Form Tambah Jadwal Kuliah</td>
             </tr>
@@ -75,6 +75,13 @@
                     </select>
                 </td>
             </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Simpan Jadwal">
+                    <input type="reset">
+                </td>
+            </tr>
+
         </table>
 </body>
 
