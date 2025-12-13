@@ -12,9 +12,9 @@
     $conn = new mysqli("localhost", "root", "", "siamu");
     ?>
     <form action="insert_jadwal.php" method="POST" class="container mt-4">
-        <table>
+    <table border="1">
             <tr>
-                <td colspan="2">Form Tambah Jadwal Kuliah</td>
+                <td colspan="2" align="center">Form Tambah Jadwal Kuliah</td>
             </tr>
             <tr>
                 <td>Hari</td>
@@ -26,7 +26,7 @@
                         <option value="Kamis">Kamis</option>
                         <option value="Jumat">Jumat</option>
                     </select>
-                    </td>
+                </td>
             </tr>
             <tr>
                 <td>Waktu</td>
@@ -49,15 +49,28 @@
                             echo "<option value='" . $brs['kode_mk'] . "'>" . $brs["nama_mk"] . "</option>";
                         ?>
                     </select>
-
+                </td>
+            </tr>
             <tr>
                 <td>Dosen</td>
                 <td>
                     <select name="dosen">
                         <?php
-                        $dosen  = $conn->query("SELECT * FROM dosen");
-                        while ($brs = $dosen ->fetch_assoc())
-                            echo "<option value='" . $brs['nik'] . "'>" . $brs["nama"] . "</option>";
+                        $dosen = $conn->query("SELECT * FROM dosen");
+                        while ($brs = $dosen->fetch_assoc())
+                            echo "<option value= '" . $brs['nik'] . "'>" . $brs['nama'] . "</option>";
+                        ?>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Ruangan</td>
+                <td>
+                    <select name="ruang">
+                        <?php
+                        $ruang = $conn->query("SELECT * FROM ruang");
+                        while ($brs = $ruang->fetch_assoc())
+                            echo "<option value= '" . $brs['kode_ruang'] . "'>" . $brs['nama_ruang'] . "</option>";
                         ?>
                     </select>
                 </td>
