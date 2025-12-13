@@ -8,7 +8,7 @@
 </head>
 
 <body>
-
+    <h1>Halo, Selamat Datang di Sistem Informasi Akademik Universitas XYZ</h1>
 </body>
 
 </html>
